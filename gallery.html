@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "gallery.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+
+</head>
+<body>
+
+    <div class = "menu">
+        <img src = "Ducati Menu.png" id = "toggleMenu" alt = "Ducati Panigale V4">
+        <ul class = "menuList">
+            <li><a href = "home.html">Home</a></li>
+            <li><a href = "shop.html">Shop</a></li>
+            <li><a href = "gallery.html">Gallery</a></li>
+            <li><a href = "services.html">Services</a></li>
+            <li><a href = "contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <hr class = "line"></hr>
+
+    <div class = "noisy">
+        <h2>NOISY MIDWEEK</h2>
+        <p> Join the ultimate bike meet for all enthusiasts at Daikoku Marsa, Malta. Check out the epic lineup of roaring machines – all bikes are welcome! Rev up, bring your crew, and be part of the vibe.</p>
+        <p>See you there!</p>
+        
+        <div class = "noisy-pics">
+            <img src = "noisyBanner.jpg" alt = "Event Banner">
+            <img src = "noisy1.jpg" alt = "Event Photo">
+            <img src = "noisy3.jpg" alt = "Event Photo">
+            <img src = "noisy2.jpg" alt = "Event Photo">
+            <img src = "yamaha.jpg" alt = "Yamaha">
+            <img src = "noisy4.jpg" alt = "Event Photo">
+            <img src = "noisy5.jpg" alt = "Event Photo">
+        </div>
+    </div>
+
+    <hr class = "line"></hr>
+
+   <div class = "footer">
+        <div class = "visit">
+            <h3>Visit Us</h3>
+            <p>Imsida Valley Road</p>
+            <p>Birkirkara BKR9024</p>
+            <p>Malta</p>
+        </div>
+        <div class = "hours">
+            <h3>Our Hours</h3>
+            <p>Monday to Friday: 9am - 6pm</p>
+            <p>Saturdays: 9am - 1pm</p>
+            <p>Sundays and Public Holidays: Closed</p>
+        </div> 
+        <div class = "socials">
+            <h3>Keep in Touch</h3>
+            <div class = "facebookpg">
+                <a href = "https://www.facebook.com/groups/1419644642736248"><img src = "facebook.png" alt = "Facebook Logo"></img></a>
+                <p>Facebook Page</p>
+            </div>
+            <div class = "instagrampg">
+                <a href = "https://www.instagram.com/noisymidweek/"><img src = "instagram.png" alt = "Instagram Logo"></img></a>
+                <p>Instagram Page</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    $(document).ready(function () {
+        $("#toggleMenu").click(function () {
+            $(".menuList").toggle();
+            if ($(".menuList").is(":visible")) {
+                alert("Menu shown");
+            } else {
+                alert("Menu hidden");
+                }
+            });
+    });
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".noisy-pics").slick({
+                dots: true,
+                infinite: true,
+                autoplay: true,
+                speed: 150,
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                fade: true,
+    });
+});
+    </script>
+    
+</body>
+</html>

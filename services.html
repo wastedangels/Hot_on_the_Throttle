@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "services.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+</head>
+<body>
+     <div class = "menu">
+        <img src = "Ducati Menu.png" id = "toggleMenu" alt = "Ducati Panigale V4">
+        <ul class = "menuList">
+            <li><a href = "home.html">Home</a></li>
+            <li><a href = "shop.html">Shop</a></li>
+            <li><a href = "gallery.html">Gallery</a></li>
+            <li><a href = "services.html">Services</a></li>
+            <li><a href = "contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <hr class = line>
+
+    <div class = "title">
+        <h2>Our Services</h2>
+        <p>From oil change to full rebuilds, we do it all</p>
+    </div>
+
+    <div class = services>
+        <div class = sr>
+            <img src = "sr.webp" alt = "Motorcycle being serviced">
+            <p>Service and Repair<div class = performance>
+            <img src = "performance.jpeg" alt = "Motorcycle Speed Test">
+            <p>Performance and Upgrades</p>
+        </div>
+        <div class = care>
+            <img src = "care.jpg" alt = "Man washing Motorcycle">
+            <p>Seasonal Care</p>
+        </div>
+    </div>
+
+    <div class = "footer">
+        <div class = "visit">
+            <h3>Visit Us</h3>
+            <p>Imsida Valley Road</p>
+            <p>Birkirkara BKR9024</p>
+            <p>Malta</p>
+        </div>
+        <div class = "hours">
+            <h3>Our Hours</h3>
+            <p>Monday to Friday: 9am - 6pm</p>
+            <p>Saturdays: 9am - 1pm</p>
+            <p>Sundays and Public Holidays: Closed</p>
+        </div>
+        <div class = "socials">
+            <h3>Keep in Touch</h3>
+            <div class = "facebookpg">
+                <a href = "https://www.facebook.com/groups/1419644642736248"><img src = "facebook.png" alt = "Facebook Logo"></img></a>
+                <p>Facebook Page</p>
+            </div>
+            <div class = "instagrampg">
+                <a href = "https://www.instagram.com/noisymidweek/"><img src = "instagram.png" alt = "Instagram Logo"></img></a>
+                <p>Instagram Page</p>
+            </div>
+        </div>
+    </div>  
+
+    <script>
+    $(document).ready(function () {
+        $("#toggleMenu").click(function () {
+            $(".menuList").toggle();
+            if ($(".menuList").is(":visible")) {
+                alert("Menu shown");
+            } else {
+                alert("Menu hidden");
+                }
+            });
+    });
+    </script>
+
+</body>
+</html>

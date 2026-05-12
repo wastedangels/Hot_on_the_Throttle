@@ -1,0 +1,249 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Bebas Neue';
+}
+
+.menu {
+    display: flex;
+    background-color: #c60a00;
+    color: #F2EBE2;
+    padding: 0px;
+}
+
+.menu img {
+    width: 200px;
+    height:auto;;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu li {
+    margin: 35px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu li a {
+    color: #F2EBE2;
+    text-decoration: none;
+}
+
+.menu li a:hover {
+    background-color: #F2EBE2;
+    text-decoration: underline;
+    color: #c60a00;
+}
+
+.line {
+    border: 0;
+    border-top: 3px solid #F2EBE2;
+    margin: 0;
+    padding: 0;
+}
+
+.noisy{
+    width: 100%;
+    height: 1300px;
+    color: #F2EBE2;
+    background-color: #c60a00;
+    margin: 0;
+    padding:0px;
+}
+
+.noisy .noisy-pics {
+    width: 80%;
+    margin: 40px auto;
+}
+.noisy .noisy-pics img {
+    width: 80%;
+    height: 800px;
+    object-fit: fill;
+    border-radius: 20px;
+    border: 5px solid #F2EBE2;
+    gap: 50px;
+}
+
+.noisy h2 {
+    margin: 0;
+    padding-top: 4%;
+    display:flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 80px;
+    font-weight: bolder;
+}
+
+.noisy p {
+    margin:0;
+    display:flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 35px;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.footer {
+    width: 100%;
+    height: 200px;
+    background-color: #c60a00;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #F2EBE2;
+}
+
+.footer .visit p, .footer .visit h3 {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 30px;
+    margin: 0px;
+}
+
+.footer .visit h3 {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.footer .visit p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer .hours h3, .footer .hours p {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer .hours h3 {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.footer .hours p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer .socials {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    margin: 0px;
+}
+
+.footer .socials h3 {
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer .socials img {
+    width: 35px;
+    height: 35px;
+}
+
+.socials .facebookpg, .socials .instagrampg {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    padding: 0px;
+    margin: 0px;
+}
+
+.socials .facebookpg p, .socials .instagrampg p {
+    color: #F2EBE2;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0px;
+    padding-top: 7px;
+}
+
+.socials .facebookpg a:hover, .socials .instagrampg a:hover {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+@media (max-width:300px) {
+    .menu {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        flex-wrap: wrap;
+        overflow: hidden;
+    }
+
+    .menu ul {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+    }
+
+
+    .menu li {
+        margin: 10px;
+        font-size: 15px;
+    }
+
+    .ducati-quote{
+        height: auto;
+        width:100%;
+    }
+
+    .noisy h2 {
+        font-size: 50px;
+        font-style: italic;
+        font-weight: bolder;
+        text-decoration: underline;
+    }
+
+    .noisy p {
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .noisy {
+        height: 1250px;
+    }
+
+    .footer {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    }
+
+    .footer .visit h3,.footer .socials h3,.footer .hours h3{
+        font-size: 15px;
+    }
+
+    .footer .visit p,.footer .socials p,.footer .hours p{
+        font-size: 10px;
+
+    }
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "shop.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+</head>
+<body>
+
+    <div class = "menu">
+        <img src = "Ducati Menu.png" id = "toggleMenu" alt = "Motorcycle Menu Button">
+        <ul class = "menuList">
+            <li><a href = "home.html">Home</a></li>
+            <li><a href = "shop.html">Shop</a></li>
+            <li><a href = "gallery.html">Gallery</a></li>
+            <li><a href = "services.html">Services</a></li>
+            <li><a href = "contact.html">Contact</a></li>
+        </ul>
+    </div>
+    <hr class = "line"></hr>
+
+    <div class = "ducati-quote">
+        <h3>Red isn't just a colour...</h3>
+        <h2>it's a lifestyle</h3>
+    </div>
+
+    <div class = "ducati">
+        <div class = "panigale">
+            <img src = "ducati-p.jpg" alt = "Ducati Panigale V4" class = "img1">
+            <div class = "panigale-options">
+                <h3>Ducati Panigale V4</h3>
+                <p>From: €35,435</p>
+                <button onclick = "showPanigale()">Info</button>
+                <img src = "cart.png" alt = "Add to Cart" class = "cart">
+
+            </div>
+        </div>
+        <div class = "streetfighter">
+            <img src = "streetfighter.jpg" alt = "Ducati Streetfighter V4" class = "img2">
+            <div class = "streetfighter-options">
+                <h3>Ducati Streetfighter V4</h3>
+                <p>From: €31,527</p>
+                <div class = button>
+                    <button onclick = "showStreetfighter()">Info</button>
+                </div>
+                <div class = "cart">
+                    <img src = "cart.png" alt ="Add to Cart">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="a-quote">
+        <h3>Aprilia built on the track, unleashed on the road</h3>
+    </div>
+
+    <div class = "aprilia">
+        <div class = "rsv4">
+            <img src = "rsv4.jpeg" alt = "Aprilia RSV4" class = "img3">
+            <h3>Aprilia RSV4</h3>
+            <p>From: €23,700</p>
+            <button onclick = "showRSV4()">Info</button>
+            <div class = "cart">
+                <img src = "cart.png" alt ="Add to Cart">
+            </div>
+        </div>
+
+        <div class = "rs660">
+            <img src = "rs660.jpg" alt = "Aprilia RS660" class = "img4">
+            <h3>Aprilia RS660</h3>
+            <p>From: €11,900</p>
+            <button onclick = "showRS660()">Info</button>
+            <div class = "cart">
+                <img src = "cart.png" alt ="Add to Cart">
+            </div>
+        </div>
+    </div>
+
+    <hr class = "line"></hr>
+
+    <div class = "footer">
+        <div class = "visit">
+            <h3>Visit Us</h3>
+            <p>Imsida Valley Road</p>
+            <p>Birkirkara BKR9024</p>
+            <p>Malta</p>
+        </div>
+        <div class = "hours">
+            <h3>Our Hours</h3>
+            <p>Monday to Friday: 9am - 6pm</p>
+            <p>Saturdays: 9am - 1pm</p>
+            <p>Sundays and Public Holidays: Closed</p>
+        </div>
+        <div class = "socials">
+            <h3>Keep in Touch</h3>
+            <div class = "facebookpg">
+                <a href = "https://www.facebook.com/groups/1419644642736248"><img src = "facebook.png" alt = "Facebook Logo"></img></a>
+                <p>  Facebook Page</p>
+            </div>
+            <div class = "instagrampg">
+                <a href = "https://www.instagram.com/noisymidweek/"><img src = "instagram.png" alt = "Instagram Logo"></img></a>
+                <p>Instagram Page</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    const carts = document.querySelectorAll(".cart");
+    carts.forEach(cart => {
+        cart.addEventListener("click", function () {
+            alert("Added to cart");
+    });
+    });
+    </script>
+    <script>
+        function showPanigale() {
+            alert("The Ducati Panigale V2 is a high-performance sportbike designed to deliver a mix of everyday usability and track-level performance. It is powered by a 955cc Superquadro L-twin engine that produces strong mid-range power and smooth acceleration, making it exciting both on road and on track. The bike can accelerate from 0 to 100 km/h in around 3 seconds and reaches a top speed of approximately 270 km/h. Its aerodynamic design, inspired by Ducati’s racing heritage, helps improve stability at high speeds while giving it an aggressive and premium look. The Panigale V2 also features advanced electronics such as traction control, multiple riding modes, and ABS, allowing riders to adjust performance depending on conditions.")
+        }
+        function showStreetfighter() {
+            alert("The Ducati Streetfighter V2 is a naked sportbike that combines aggressive performance with a more upright and comfortable riding position compared to a fully-faired superbike. It uses a 955cc Superquadro L-twin engine, delivering strong power and quick throttle response, making it exciting both in city riding and on twisty roads. The bike is capable of accelerating from 0 to 100 km/h in around 3.2 seconds and has a top speed of approximately 270 km/h. Without full fairings, it exposes its mechanical design, giving it a raw and aggressive look, while still benefiting from advanced electronics like traction control, multiple riding modes, and cornering ABS for improved safety and control.")
+        }
+        function showRSV4(){
+            alert("The Aprilia RSV4 is a premium superbike designed with pure racing DNA, inspired by Aprilia’s MotoGP experience. It is powered by a 1099cc V4 engine that delivers extreme power and rapid acceleration, making it one of the most performance-focused motorcycles in its class. The RSV4 can accelerate from 0 to 100 km/h in around 3 seconds and reaches a top speed of approximately 300 km/h, depending on the version. It features a highly aerodynamic full-fairing design, advanced electronics such as traction control, wheelie control, riding modes, and cornering ABS, all aimed at maximizing performance while maintaining control at high speeds. The bike is built for riders who want track-level performance combined with cutting-edge technology and sharp handling.")
+        }
+        function showRS660() {
+            alert("The Aprilia RS660 is a middleweight sportbike designed to offer a perfect balance between performance, agility, and everyday usability. It is powered by a 659cc parallel-twin engine derived from the front bank of the RSV4, delivering smooth yet responsive power that is ideal for both road riding and spirited weekend runs. The RS660 can accelerate from 0 to 100 km/h in around 3.9 seconds and has a top speed of approximately 240 km/h. It features a lightweight chassis, aerodynamic fairing design, and advanced electronics such as traction control, multiple riding modes, quickshifter, and cornering ABS. Overall, it is built to be a more accessible sportbike while still carrying Aprilia’s racing-inspired technology and sharp handling characteristics.")
+        }
+    </script>
+
+    <script>
+    $(document).ready(function () {
+        $("#toggleMenu").click(function () {
+            $(".menuList").toggle();
+            if ($(".menuList").is(":visible")) {
+                alert("Menu shown");
+            } else {
+                alert("Menu hidden");
+                }
+
+            });
+
+    });
+    </script>
+
+</body>
+</html>

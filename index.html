@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "home.css"></link>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Hot On The Throttle</title>
+</head>
+<body>
+    <div class = "menu">
+        <img src = "Ducati Menu.png" id = "toggleMenu"  alt = "Ducati Panigale V4">
+        <ul class = "menuList">
+            <li><a href = "index.html">Home</a></li>
+            <li><a href = "shop.html">Shop</a></li>
+            <li><a href = "gallery.html">Gallery</a></li>
+            <li><a href = "services.html">Services</a></li>
+            <li><a href = "contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <hr class = "line"></hr>
+
+    <div class = "content1">
+        <div class = "title">
+            <h1>Hot On The Throttle</h1>
+            <h3>Since 2005</h3>
+        </div>
+        <div class = "pictures">
+            <img src = "panigale and streetfighter.jpeg" alt = "Ducati Panigale V4 and Streetfighter V4" class = "img1">
+            <img src = "Aprilia.jpg" alt = "Aprilia RSV4" class = "img2">
+        </div>
+    </div>
+
+    <div class = quote>
+        <h3>“Italian engineering isn’t built to be perfect — it’s built to feel alive.”</h3>
+        <h5>- Massimo Bordi</h5>
+    </div>
+
+    <div class = "sale">
+        <div class = "sale-img">
+            <img src = "Ducati Monster.jpg" alt = "Ducati Monster">
+        </div>
+        <div class = "sale-text">
+            <h3>Ducati Monster</h3>
+            <p>Engine: 937cc</p>
+            <p>Horsepower: ~ 111hp</p> 
+            <p>0-100km/hr: ~ 3.6 seconds</p> 
+            <p>Top speed: ~ 210 - 220km/hr</p> 
+            <p>Price: €16,169</p>
+            <button><a href = "shop.html">Shop our Bikes</a></button>
+        </div>
+    </div>
+
+    <div class = "content2">
+        <h2>“Every detail must earn its place.”</h2>
+        <h5>— Romano Albesiano</h5>
+        <div class = "content2-pics">
+            <img src = "Ducati Panigale.jpg" alt = "Ducati Panigale V4" class = "pic1" title = "Ducati">
+            <img src = "Aprilia RSV4.jpg" alt = "Aprilia RSV4" class = "pic2">
+        </div>
+    </div>
+
+<div class="social">
+    <div class = "instagram">
+        <a href="https://www.instagram.com/noisymidweek/" target="Instagram">
+            <img src="instagram.png" alt="Instagram Logo">
+            <h2>Follow us on Instagram!</h2>
+        </a>
+    </div>
+    <div class = "facebook">
+        <a href="https://www.facebook.com/groups/1419644642736248" target="Facebook">
+            <img src="facebook.png" alt="Facebook Logo">
+            <h2>Like our Facebook Page!</h2></a>
+    </div>
+</div>
+
+    <div class = "newsletter">
+        <h2>Stay In The Loop!</h2>
+        <p>Enter your email to receive news whenever a new model arrives</p>
+        <textarea placeholder="Please enter your email address here"></textarea>
+        <button>Subscribe</button>
+    </div>
+
+    <div class = "footer">
+        <div class = "visit">
+            <h3>Visit Us</h3>
+            <p>Imsida Valley Road</p>
+            <p>Birkirkara BKR9024</p>
+            <p>Malta</p>
+        </div>
+        <div class = "hours">
+            <h3>Our Hours</h3>
+            <p>Monday to Friday: 9am - 6pm</p>
+            <p>Saturdays: 9am - 1pm</p>
+            <p>Sundays and Public Holidays: Closed</p>
+        </div>
+        <div class = "socials">
+            <h3>Keep in Touch</h3>
+            <div class = "facebookpg">
+                <a href = "https://www.facebook.com/groups/1419644642736248"><img src = "facebook.png" alt = "Facebook Logo"></img></a>
+                <p>Facebook Page</p>
+            </div>
+            <div class = "instagrampg">
+                <a href = "https://www.instagram.com/noisymidweek/"><img src = "instagram.png" alt = "Instagram Logo"></img></a>
+                <p>Instagram Page</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    $(document).ready(function () {
+        $("#toggleMenu").click(function () {
+            $(".menuList").toggle();
+            if ($(".menuList").is(":visible")) {
+                alert("Menu shown");
+            } else {
+                alert("Menu hidden");
+                }
+
+            });
+
+    });
+    </script>
+
+</body>
+</html>

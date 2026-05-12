@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "contact.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body>
+     <div class = "menu">
+        <img src = "Ducati Menu.png" id = "toggleMenu" alt = "Ducati Panigale V4">
+        <ul class = "menuList">
+            <li><a href = "home.html">Home</a></li>
+            <li><a href = "shop.html">Shop</a></li>
+            <li><a href = "gallery.html">Gallery</a></li>
+            <li><a href = "services.html">Services</a></li>
+            <li><a href = "contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <hr class = line>
+
+    <div class = "shopLocation">
+        <img src = "location1.png" alt = "Location on Map" class = "img1">
+            <div class = "opening">
+                <h3>Our Opening Hours</h3>
+                <p>Monday	9:00 - 19:00</p>
+                <p>Tuesday	9:00 - 19:00</p>
+                <p>Wednesday	9:00 - 19:00</p>
+                <p>Thursday	9:00 - 19:00</p>
+                <p>Friday	9:00 - 19:00</p>
+                <p>Saturday	Closed</p>
+                <p>Sunday	Closed</p>
+            </div>
+
+        <div class = "address">
+            <h3>Visit Us</h3>
+            <p>St Andrews Road</p>
+            <p>Swieqi, Malta</p>
+        </div>
+    </div>
+    
+    <div class = "form">
+        <h3>Contact Us</h3>
+        <form id = "contactForm" action = "mailto: jessicanavarro914@gmail.com" method = post enctype="text/plain">
+
+            <input type = "text" id = "name" placeholder = "Enter your Name">
+            <div class = "error"  id = "nameError"></div>
+
+            <input type = "email" id = "email" placeholder="Enter your Email">
+            <div class = "error" id = "emailError"></div>
+
+            <input type = "Contact Number" id = "contact" placeholder = "Enter your Phone Number">
+            <div class = "error" id = "phoneNumError"></div>
+
+            <select id="bike">
+                <option value="">Select Bike</option>
+                <option>Ducati Panigale V4</option>
+                <option>Ducati Streetfighter V4</option>
+                <option>Aprilia RS660</option>
+                <option>Aprilia RSV4</option>
+                <option>Other Services</option>
+            </select>
+
+            <input type = "textarea" id = "text" placeholder = "Leave a note?">
+
+            <button type = "Submit">Send Message</button>
+    </form>
+    </div>
+
+    <div class = "event">
+        <h3>Noisy Mid-Week</h3>
+        <p>Our Event happens every week at Daikoku Parking Lot :)</p>
+        <p>See you there!</p>
+        <img src = "location2.png" alt = "Daoikoku Parking Map Location" class = "img1">
+    </div>
+
+    <hr class = "line">
+
+   <div class = "footer">
+        <div class = "visit">
+            <h3>Visit Us</h3>
+            <p>Imsida Valley Road</p>
+            <p>Birkirkara BKR9024</p>
+            <p>Malta</p>
+        </div>
+        <div class = "hours">
+            <h3>Our Hours</h3>
+            <p>Monday to Friday: 9am - 6pm</p>
+            <p>Saturdays: 9am - 1pm</p>
+            <p>Sundays and Public Holidays: Closed</p>
+        </div> 
+        <div class = "socials">
+            <h3>Keep in Touch</h3>
+            <div class = "facebookpg">
+                <a href = "https://www.facebook.com/groups/1419644642736248"><img src = "facebook.png" alt = "Facebook Logo"></img></a>
+                <p>Facebook Page</p>
+            </div>
+            <div class = "instagrampg">
+                <a href = "https://www.instagram.com/noisymidweek/"><img src = "instagram.png" alt = "Instagram Logo"></img></a>
+                <p>Instagram Page</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        $("#contactForm").submit(function(event){
+
+        if($("#name").val() == ""){
+            alert("Enter your name");
+            event.preventDefault();
+        }
+
+        else if($("#email").val() == ""){
+            alert("Enter your email");
+            event.preventDefault();
+        }
+
+        else if ($("#contact").val() == ""){
+            alert("Enter you Phone Number");
+            event.preventDefault();
+        }
+
+        else if($("#bike").val() == ""){
+            alert("Select a bike");
+            event.preventDefault();
+        }
+
+    });
+    </script>
+
+    <script>
+    $(document).ready(function () {
+        $("#toggleMenu").click(function () {
+            $(".menuList").toggle();
+            if ($(".menuList").is(":visible")) {
+                alert("Menu shown");
+            } else {
+                alert("Menu hidden");
+                }
+            });
+    });
+    </script>
+
+</body>
+</html>

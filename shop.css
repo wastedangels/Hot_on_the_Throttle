@@ -1,0 +1,583 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.menu {
+    display: flex;
+    background-color: #c60a00;
+    color: #F2EBE2;
+    padding: 0px;
+}
+
+.menu img {
+    width: 200px;
+    height:auto;;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu li {
+    margin: 35px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu li a {
+    color: #F2EBE2;
+    text-decoration: none;
+}
+
+.menu li a:hover {
+    background-color: #F2EBE2;
+    text-decoration: underline;
+    color: #c60a00;
+}
+
+hr{
+    border: 0;
+    border-top: 3px solid #F2EBE2;
+    margin: 0;
+    padding: 0;
+}
+
+.ducati-quote{
+    color: #c60a00;
+    background-color: #F2EBE2;
+    height: 300px;
+}
+
+.ducati-quote h3 {
+    margin: 0px;
+    padding-top:100px;
+    font-size: 65px;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ducati-quote h2 {
+    margin: 0px;
+    font-size: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight:bolder;
+}
+
+.ducati {
+    display: flex;
+    width: 100%;
+    height: 700px;
+    background-color: #c60a00;
+    color:#F2EBE2;
+}
+
+.ducati .panigale{
+    width: 50%;
+    margin-top:0;
+    padding:0;
+}
+
+.ducati .img1, .ducati .img2{
+    width: 90%;
+    height: auto;
+    margin: 30px;
+    border-radius: 10px;
+    border: 5px solid #F2EBE2;
+}
+
+.ducati img:hover, .aprilia img:hover {
+    transform: scale(1.05);
+    transition: 0.5s ease;
+}
+
+.ducati .panigale-options{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+}
+
+.ducati .panigale-options h3{
+    font-size: 30px;
+    font-weight: bolder;
+    margin: 0px;
+}
+
+.ducati .panigale-options p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.ducati .panigale-options img {
+    width: 8%;
+    height: auto;
+}
+
+.ducati .streetfighter {
+    width: 42%;
+    height: auto;
+    margin-top: 30px;
+    margin-left: 30px;
+    color: #F2EBE2;
+}
+
+.ducati .streetfighter .img2 {
+    width: 90%;
+    height:auto;
+    border-radius: 10px;
+    border: 5px solid #F2EBE2;
+    margin-top: 0px;
+}
+
+.ducati .streetfighter h3 {
+    font-size: 30px;
+    font-weight: bolder;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    margin-top: 0px;
+}
+
+.ducati .streetfighter p {
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    font-weight: bolder;
+}
+
+.ducati .streetfighter .cart img {
+    width: 10%;
+    border-radius: 0;
+    border:0;
+}
+
+.ducati .streetfighter .cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ducati .streetfighter button, .ducati .panigale button {
+    width: 30%;
+    height: auto;
+    border-radius: 20px;
+    border: 1px solid #F2EBE2;
+    color: #F2EBE2;
+    background-color: black;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.ducati button:hover, .aprilia button:hover {
+    transform: scale(1.05);
+    transition: 0.5s ease;
+}
+
+.ducati .streetfighter .button {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a-quote {
+    width: 100%;
+    height: 900px;
+    background-image: url(aprilia-bg.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #F2EBE2;
+    color: #c60a00;
+    display:flex;
+    justify-content: center;
+}
+
+.a-quote img {
+    width:100%;
+    height:auto;
+}
+
+.a-quote h3 {
+    width: 70%;
+    text-align: center;
+    font-size: 80px;
+    font-weight: bolder;
+    margin: 0px;
+    font-style: italic;
+}
+
+
+.aprilia {
+    height: 800px;
+    display:flex;
+    width:100%;
+    background-color: #c60a00;
+    color: #F2EBE2;
+}
+
+.aprilia .rsv4 img, .aprilia .rs660 img {
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+
+.aprilia .rsv4, .aprilia .rs660{
+    width:50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.aprilia .rsv4 img{
+    width: 60%;
+    margin-left: 0;
+    margin-top: 5%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #F2EBE2;
+}
+
+.aprilia .rs660 img {
+    width: 92%;
+    height: auto;
+    margin-right: 10%;
+    margin-top: 15%;
+    border-radius: 8px;
+    border: 3px solid #F2EBE2;
+}
+
+.aprilia .rsv4 .cart img, .aprilia .rs660 .cart img{
+    width: 5%;
+    border: 0;
+}
+
+
+.aprilia .rsv4 h3, .aprilia .rs660 h3 {
+    width: 55%;
+    display: flex;
+    font-weight: bolder;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    margin-top: 5%;
+}
+
+.aprilia .rsv4 p, .aprilia .rs660 p {
+    width: 55%;
+    display: flex;
+    font-weight: bolder;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    margin:0px;
+}
+
+.aprilia .rsv4 .cart img, .aprilia .rs660 .cart img{
+    display:flex;
+    font-weight: bold;
+    width: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.rsv4 button, .rs660 button {
+    width: 30%;
+    height: auto;
+    border-radius: 20px;
+    border: 1px solid #F2EBE2;
+    color: #F2EBE2;
+    background-color: black;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.footer {
+    width: 100%;
+    height: 200px;
+    background-color: #c60a00;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #F2EBE2;
+}
+
+.footer .visit p, .footer .visit h3 {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 30px;
+    margin: 0px;
+}
+
+.footer .visit h3 {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.footer .visit p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer .hours h3, .footer .hours p {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer .hours h3 {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.footer .hours p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer .socials {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+    margin: 0px;
+}
+
+.footer .socials h3 {
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer .socials img {
+    width: 35px;
+    height: 35px;
+}
+
+.socials .facebookpg, .socials .instagrampg {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    padding: 0px;
+    margin: 0px;
+}
+
+.socials .facebookpg p, .socials .instagrampg p {
+    color: #F2EBE2;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0px;
+    padding-top: 7px;
+}
+
+.socials .facebookpg a:hover, .socials .instagrampg a:hover {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+@media (max-width: 300px) {
+
+   .menu {
+        display: flex;
+        flex-direction: row;
+        justify-content:center;
+        flex-wrap: wrap;
+        overflow: hidden;
+    }
+
+    .menu ul {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+    }
+
+
+    .menu li {
+        margin: 10px;
+        font-size: 15px;
+    }
+
+    .ducati-quote{
+        height: auto;
+        width:100%;
+    }
+
+    .ducati-quote h3{
+        display:flex;
+        padding-top:25px;
+        padding-left: 15px;
+        padding-right: 15px;
+        font-size: 45px;
+        align-items: left;
+        justify-content: left;
+    }
+
+    .ducati-quote h2{
+        display:flex;
+        padding-top:0;
+        padding-left: 20px;
+        padding-right: 15px;
+        padding-bottom: 25px;
+        font-size: 20px;
+        align-items: left;
+        justify-content: left;
+        text-decoration: underline;
+        font-weight: bolder;
+    }
+
+    .ducati{
+        display: flex;
+        flex-direction: column;
+        height: 700px;
+    }
+
+    .ducati .panigale {
+        width: 100%;
+    }
+
+    .ducati .panigale img{
+        width:230px;
+        height: auto;
+        border: 2px solid #F2EBE2
+    }
+
+    .ducati .panigale h3 {
+        font-size: 30px;
+        display:flex;
+        text-align: center;
+        padding-top: 0;
+    }
+
+    .ducati .panigale p {
+        font-size: 20px;
+        margin-top: 0px;
+        margin-bottom: 0;
+    }
+
+    .ducati .panigale .cart {
+        border: 0;
+        width:10%;
+        margin-top: 0px;
+    }
+
+    .ducati .panigale button {
+        width: 20%;
+        margin-top: 10px;
+    }
+
+    .ducati .streetfighter{
+        width: 100%;
+        margin: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ducati .streetfighter .img2 {
+        width: 230px;
+        height: auto;
+        border: 2px solid #F2EBE2;
+        margin: 0;
+        margin-top: 20px;
+    }
+    
+    .ducati .streetfighter h3{
+        font-size: 28px;
+        font-weight: bolder;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        display:flex;
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+
+    .ducati .streetfighter p {
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .ducati .streetfighter .cart {
+        width:100%;
+        margin-top: 0px;
+    }
+    
+    .ducati .streetfighter button {
+        width: 20%;
+        margin-top: 10px;
+    }
+
+    .a-quote{
+        background-image: none;
+        background-color: #F2EBE2;
+        width:100%;
+        height:auto;
+    }
+
+    .a-quote h3 {
+        font-size: 45px;
+        margin: 20px;
+    }
+
+    .aprilia {
+        width: 100%;
+        flex-direction: column;
+        height: 800px;
+    }
+
+    .aprilia .rs660, .aprilia .rsv4 {
+        width:100%;
+    }
+
+    .aprilia .rs660 {
+        margin: 15px;
+    }
+    .footer {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .footer .visit h3,.footer .socials h3,.footer .hours h3{
+        font-size: 15px;
+    }
+
+    .footer .visit p,.footer .socials p,.footer .hours p{
+        font-size: 10px;
+
+    }
+}
